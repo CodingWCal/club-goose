@@ -225,3 +225,5 @@ MIT License - feel free to use this project as inspiration for your own "No Keyb
 **Built with 🦆 Goose AI Agents for the "No Keyboards Allowed" Hackathon**
 
 *"Conduct your music with nothing but your voice!"* 🎵✨
+
+Thank you to Block for keeping Goose open source and allowing us the opportunity to create in new ways!
